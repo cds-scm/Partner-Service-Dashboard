@@ -23766,3 +23766,13 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-11-27T08:16:51.010949Z,Inbound Queue,PT3.986935S,True,Queue,1,Waiting,8196
 2026-11-27T11:06:38.539694Z,Internal,PT3.547738S,True,Digital Receptionist,1,Answered,DialCode
 2026-11-27T11:00:09.144822Z,Internal,PT3.502877S,True,Digital Receptionist,1,Answered,DialCode
+2026-11-30T02:59:45.52172Z,Internal,PT3.391038S,True,Digital Receptionist,1,Answered,DialCode
+2026-11-30T02:44:05.007028Z,Internal,PT3.402159S,True,Digital Receptionist,1,Answered,DialCode
+2026-11-30T02:33:33.7388Z,Inbound,PT2M57.196288S,True,Extension,1,Answered,0113
+2026-11-30T02:33:33.60865Z,Inbound Queue,PT2.448114S,True,Queue,1,Waiting,8196
+2026-11-30T02:18:44.698552Z,Inbound,PT3M14.328539S,True,Extension,1,Answered,0112
+2026-11-30T02:18:44.574727Z,Inbound Queue,PT1.824598S,True,Queue,1,Waiting,8196
+2026-11-30T01:50:16.236247Z,Internal,PT3.413239S,True,Digital Receptionist,1,Answered,DialCode
+2026-11-30T01:47:47.58126Z,Internal,PT3.313344S,True,Digital Receptionist,1,Answered,DialCode
+2026-11-30T01:47:35.511493Z,Internal,PT0S,False,Digital Receptionist,1,Unanswered,DialCode
+2026-11-30T01:45:15.019064Z,Internal,PT0.97501S,True,Digital Receptionist,1,Answered,DialCode
