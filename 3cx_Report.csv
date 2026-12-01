@@ -23959,3 +23959,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-01T08:27:39.066631Z,Inbound Queue,PT2.14031S,True,Queue,1,Waiting,8196
 2026-12-01T08:10:14.232533Z,Inbound,PT4M40.563841S,True,Extension,1,Answered,0112
 2026-12-01T08:10:14.03965Z,Inbound Queue,PT2.502137S,True,Queue,1,Waiting,8196
+2026-12-01T11:00:21.256768Z,Internal,PT3.512368S,True,Digital Receptionist,1,Answered,DialCode
