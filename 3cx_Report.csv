@@ -24022,3 +24022,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-02T08:06:46.913583Z,Inbound Queue,PT1M6.278553S,True,Queue,1,Waiting,8196
 2026-12-02T07:58:15.655347Z,Inbound,PT11M38.906537S,True,Extension,1,Answered,0113
 2026-12-02T07:58:15.502267Z,Inbound Queue,PT1.656078S,True,Queue,1,Waiting,8196
+2026-12-02T11:03:39.334426Z,Internal,PT3.413858S,True,Digital Receptionist,1,Answered,DialCode
