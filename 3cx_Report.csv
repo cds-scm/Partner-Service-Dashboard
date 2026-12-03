@@ -24023,3 +24023,25 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-02T07:58:15.655347Z,Inbound,PT11M38.906537S,True,Extension,1,Answered,0113
 2026-12-02T07:58:15.502267Z,Inbound Queue,PT1.656078S,True,Queue,1,Waiting,8196
 2026-12-02T11:03:39.334426Z,Internal,PT3.413858S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T03:02:59.301676Z,Internal,PT1.205843S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T02:56:01.307672Z,Internal,PT0.59079S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T02:46:42.156644Z,Inbound,PT4M8.300784S,True,Extension,1,Answered,0112
+2026-12-03T02:46:41.927008Z,Inbound Queue,PT1.814063S,True,Queue,1,Waiting,8196
+2026-12-03T02:40:39.248807Z,Inbound Queue,PT2.186889S,True,Queue,1,Waiting,8048
+2026-12-03T02:40:04.659322Z,Inbound,PT32.523604S,True,Extension,1,Answered,0114
+2026-12-03T02:40:04.429184Z,Inbound Queue,PT2.319253S,True,Queue,1,Waiting,8196
+2026-12-03T02:33:48.576038Z,Inbound,PT3.529004S,True,Extension,1,Answered,0113
+2026-12-03T02:33:48.367346Z,Inbound Queue,PT1.714598S,True,Queue,1,Waiting,8196
+2026-12-03T02:16:45.37701Z,Internal,PT0.520008S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T02:15:44.885468Z,Internal,PT1.263626S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T02:15:09.978588Z,Inbound,PT1M20.704386S,True,Extension,1,Answered,0112
+2026-12-03T02:15:09.846435Z,Inbound Queue,PT2.219394S,True,Queue,1,Waiting,8196
+2026-12-03T02:07:01.633589Z,Internal,PT0.565657S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T02:02:42.002375Z,Internal,PT3.390015S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T02:04:07.259354Z,Inbound Queue,PT3.713347S,True,Queue,1,Waiting,8048
+2026-12-03T02:02:59.640946Z,Inbound,PT1M5.673508S,True,Extension,1,Answered,0114
+2026-12-03T02:02:59.429656Z,Inbound Queue,PT2.129269S,True,Queue,1,Waiting,8196
+2026-12-03T02:01:43.564299Z,Inbound,PT6M11.932817S,True,Extension,1,Answered,0113
+2026-12-03T02:01:43.433415Z,Inbound Queue,PT2.335369S,True,Queue,1,Waiting,8196
+2026-12-03T01:52:03.546995Z,Internal,PT3.314178S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-03T01:49:40.975165Z,Internal,PT3.412194S,True,Digital Receptionist,1,Answered,DialCode
