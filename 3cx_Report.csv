@@ -24237,3 +24237,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-04T08:16:06.955251Z,Outbound,PT4M15.803544S,True,External,1,Answered,10009
 2026-12-04T08:10:51.725959Z,Inbound,PT5M6.122422S,True,Extension,1,Answered,0114
 2026-12-04T08:10:51.538969Z,Inbound Queue,PT1.987267S,True,Queue,1,Waiting,8196
+2026-12-04T10:05:37.998008Z,Internal,PT3.413906S,True,Digital Receptionist,1,Answered,DialCode
