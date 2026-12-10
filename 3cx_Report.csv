@@ -24569,3 +24569,5 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-10T06:04:30.049106Z,Inbound Queue,PT9.534592S,True,Queue,1,Waiting,8196
 2026-12-10T06:02:55.88964Z,Inbound,PT21.542118S,True,System,1,Answered,8586
 2026-12-10T06:02:55.705233Z,Inbound Queue,PT0.266338S,True,Queue,1,Unanswered,8196
+2026-12-10T07:52:01.988808Z,Inbound,PT1M20.5074S,True,Extension,1,Answered,0112
+2026-12-10T07:52:01.80307Z,Inbound Queue,PT2.73852S,True,Queue,1,Waiting,8196
