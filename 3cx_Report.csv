@@ -24806,3 +24806,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-11T08:19:38.101372Z,Inbound Queue,PT1.497224S,True,Queue,1,Waiting,8196
 2026-12-11T08:17:19.875001Z,Internal,PT3.513284S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-11T07:46:42.973287Z,Outbound,PT18M35.25862S,True,External,1,Answered,10009
+2026-12-11T10:56:27.107968Z,Internal,PT3.413107S,True,Digital Receptionist,1,Answered,DialCode
