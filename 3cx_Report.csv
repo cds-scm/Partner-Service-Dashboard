@@ -25063,3 +25063,13 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-15T07:59:05.874632Z,Inbound Queue,PT4M25.832273S,True,Queue,1,Waiting,8048
 2026-12-15T07:57:48.196621Z,Inbound,PT1M15.856456S,True,Extension,1,Answered,0114
 2026-12-15T07:57:47.993744Z,Inbound Queue,PT2.042509S,True,Queue,1,Waiting,8196
+2026-12-16T02:48:55.4316Z,Inbound Queue,PT2.784251S,True,Queue,1,Waiting,8048
+2026-12-16T02:48:31.99143Z,Inbound,PT21.637396S,True,Extension,1,Answered,0113
+2026-12-16T02:48:31.771205Z,Inbound Queue,PT1.991883S,True,Queue,1,Waiting,8196
+2026-12-16T02:43:29.294105Z,Inbound,PT16M52.357407S,True,Extension,1,Answered,0112
+2026-12-16T02:43:29.066898Z,Inbound Queue,PT1.65656S,True,Queue,1,Waiting,8196
+2026-12-16T02:38:56.529727Z,Outbound,PT55.211602S,True,External,1,Answered,10009
+2026-12-16T02:20:18.760563Z,Internal,PT0.47663S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-16T02:12:00.611128Z,Outbound,PT2M37.158781S,True,External,1,Answered,10009
+2026-12-16T01:50:42.773866Z,Internal,PT3.413281S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-16T01:50:05.601626Z,Internal,PT3.405945S,True,Digital Receptionist,1,Answered,DialCode
