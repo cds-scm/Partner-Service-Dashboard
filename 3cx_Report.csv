@@ -25158,3 +25158,10 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-16T08:15:59.204722Z,Inbound Queue,PT3.067676S,True,Queue,1,Waiting,8196
 2026-12-16T08:05:36.41041Z,Inbound,PT11M37.849161S,True,Extension,1,Answered,0113
 2026-12-16T08:05:36.219829Z,Inbound Queue,PT3.744118S,True,Queue,1,Waiting,8196
+2026-12-16T11:04:24.82478Z,Internal,PT3.531538S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-16T11:03:41.066271Z,Internal,PT3.419476S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-16T09:57:44.884713Z,Inbound Queue,PT19.452454S,True,Queue,1,Waiting,8048
+2026-12-16T09:57:26.652243Z,Inbound,PT16.043987S,True,Extension,1,Answered,0113
+2026-12-16T09:57:26.409993Z,Inbound Queue,PT2.343478S,True,Queue,1,Waiting,8196
+2026-12-16T09:51:44.822728Z,Inbound,PT23M42.855819S,True,Extension,1,Answered,0112
+2026-12-16T09:51:44.608153Z,Inbound Queue,PT2.997197S,True,Queue,1,Waiting,8196
