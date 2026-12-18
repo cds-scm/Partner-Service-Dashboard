@@ -25340,3 +25340,18 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-17T08:05:56.69338Z,Inbound Queue,PT1.934579S,True,Queue,1,Waiting,8196
 2026-12-17T08:04:53.607391Z,Inbound,PT2M13.202404S,True,Extension,1,Answered,0114
 2026-12-17T08:04:53.413082Z,Inbound Queue,PT2.646535S,True,Queue,1,Waiting,8196
+2026-12-18T03:01:02.187129Z,Internal,PT3.519775S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-18T02:55:00.834213Z,Internal,PT3.513094S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-18T02:45:57.332683Z,Inbound,PT6M36.761581S,True,Extension,1,Answered,0112
+2026-12-18T02:45:57.213722Z,Inbound Queue,PT2.461636S,True,Queue,1,Waiting,8196
+2026-12-18T02:38:11.291682Z,Inbound,PT7M14.048123S,True,Extension,1,Answered,0114
+2026-12-18T02:38:11.015981Z,Inbound Queue,PT2.426015S,True,Queue,1,Waiting,8196
+2026-12-18T02:21:41.666492Z,Inbound Queue,PT1M0.986447S,True,Queue,1,Waiting,8048
+2026-12-18T02:21:02.142719Z,Inbound,PT37.69444S,True,Extension,1,Answered,0113
+2026-12-18T02:21:01.951889Z,Inbound Queue,PT1.960135S,True,Queue,1,Waiting,8196
+2026-12-18T02:13:28.22804Z,Inbound Queue,PT3.442185S,True,Queue,1,Waiting,8048
+2026-12-18T02:12:45.686713Z,Inbound,PT40.863445S,True,Extension,1,Answered,0112
+2026-12-18T02:12:45.471431Z,Inbound Queue,PT1.897614S,True,Queue,1,Waiting,8196
+2026-12-18T01:50:29.196993Z,Internal,PT3.402204S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-18T01:46:08.29725Z,Internal,PT3.413132S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-18T01:42:35.384586Z,Internal,PT3.41428S,True,Digital Receptionist,1,Answered,DialCode
