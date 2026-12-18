@@ -25500,3 +25500,6 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-18T08:07:48.86897Z,Internal,PT3.414813S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-18T08:07:44.61327Z,Inbound,PT3M11.885024S,True,Extension,1,Answered,0114
 2026-12-18T08:07:44.356014Z,Inbound Queue,PT6.364078S,True,Queue,1,Waiting,8196
+2026-12-18T09:59:16.068775Z,Inbound Queue,PT4M12.936788S,True,Queue,1,Waiting,8048
+2026-12-18T09:58:41.579179Z,Inbound,PT31.244632S,True,Extension,1,Answered,0112
+2026-12-18T09:58:41.363154Z,Inbound Queue,PT3.502049S,True,Queue,1,Waiting,8196
