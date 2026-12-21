@@ -25516,3 +25516,29 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-21T02:02:28.655292Z,Internal,PT3.403357S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-21T01:51:08.513004Z,Internal,PT0.385786S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-21T01:50:46.88137Z,Internal,PT3.403055S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-21T05:00:08.05843Z,Internal,PT3.513145S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-21T04:48:23.529213Z,Internal,PT3.383843S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-21T04:34:51.673912Z,Internal,PT3.51282S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-21T04:26:29.687015Z,Inbound,PT35.240093S,True,Extension,1,Answered,0112
+2026-12-21T04:26:29.635404Z,Inbound Queue,PT2.414036S,True,Queue,1,Waiting,8196
+2026-12-21T04:18:21.069172Z,Inbound,PT4M49.047615S,True,Extension,1,Answered,0113
+2026-12-21T04:18:20.973414Z,Inbound Queue,PT2.216396S,True,Queue,1,Waiting,8196
+2026-12-21T04:15:05.170989Z,Inbound,PT2M13.757079S,True,Extension,1,Answered,0112
+2026-12-21T04:15:04.960515Z,Inbound Queue,PT2.109489S,True,Queue,1,Waiting,8196
+2026-12-21T04:12:19.895669Z,Inbound Queue,PT1M48.772593S,True,Queue,1,Unanswered,8048
+2026-12-21T04:11:55.601401Z,Inbound,PT22.193085S,True,Extension,1,Answered,0113
+2026-12-21T04:11:55.361765Z,Inbound Queue,PT2.343163S,True,Queue,1,Waiting,8196
+2026-12-21T03:59:05.852493Z,Inbound,PT1M8.408958S,True,Extension,1,Answered,0112
+2026-12-21T03:59:05.640466Z,Inbound Queue,PT2.694866S,True,Queue,1,Waiting,8196
+2026-12-21T03:54:06.852959Z,Inbound,PT11M31.013107S,True,Extension,1,Answered,0113
+2026-12-21T03:54:06.714933Z,Inbound Queue,PT2.082584S,True,Queue,1,Waiting,8196
+2026-12-21T03:40:02.36834Z,Inbound,PT1M24.964696S,True,Extension,1,Answered,0112
+2026-12-21T03:40:02.148903Z,Inbound Queue,PT1.809051S,True,Queue,1,Waiting,8196
+2026-12-21T03:23:54.787381Z,Outbound,PT0S,False,External,1,Unanswered,10009
+2026-12-21T03:22:02.718518Z,Outbound,PT52.628264S,True,External,1,Answered,10009
+2026-12-21T03:15:22.801004Z,Outbound,PT4M17.429244S,True,External,1,Answered,10009
+2026-12-21T03:14:44.33091Z,Outbound,PT0S,False,External,1,Unanswered,10009
+2026-12-21T03:04:18.787937Z,Outbound,PT6M15.708248S,True,External,1,Answered,10009
+2026-12-21T03:06:11.408433Z,Inbound Queue,PT39.248634S,True,Queue,1,Waiting,8048
+2026-12-21T03:05:17.480132Z,Inbound,PT52.236957S,True,Extension,1,Answered,0113
+2026-12-21T03:05:17.253679Z,Inbound Queue,PT1.926678S,True,Queue,1,Waiting,8196
