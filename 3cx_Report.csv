@@ -25722,3 +25722,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-22T08:02:56.448611Z,Inbound Queue,PT4M23.382345S,True,Queue,1,Waiting,8048
 2026-12-22T08:02:31.239176Z,Inbound,PT21.772502S,True,Extension,1,Answered,0112
 2026-12-22T08:02:31.117125Z,Inbound Queue,PT3.66109S,True,Queue,1,Waiting,8196
+2026-12-22T11:00:05.301019Z,Internal,PT3.513332S,True,Digital Receptionist,1,Answered,DialCode
