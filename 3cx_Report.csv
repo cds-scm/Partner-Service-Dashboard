@@ -25937,3 +25937,27 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-24T05:34:30.894377Z,Internal,PT3.512183S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-24T05:34:27.462036Z,Internal,PT1.043147S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-24T05:34:09.536494Z,Internal,PT3.48794S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T10:03:37.330301Z,Internal,PT3.412711S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T09:31:08.986441Z,Inbound Queue,PT58.766699S,True,Queue,1,Waiting,8048
+2026-12-24T09:30:40.312285Z,Inbound,PT25.596968S,True,Extension,1,Answered,0114
+2026-12-24T09:30:40.121856Z,Inbound Queue,PT3.233675S,True,Queue,1,Waiting,8196
+2026-12-24T09:22:27.314889Z,Inbound,PT1M40.642114S,True,Extension,1,Answered,0113
+2026-12-24T09:22:27.12864Z,Inbound Queue,PT1.717449S,True,Queue,1,Waiting,8196
+2026-12-24T09:21:21.6615Z,Inbound,PT11M16.341242S,True,Extension,1,Answered,0112
+2026-12-24T09:21:21.533781Z,Inbound Queue,PT4.205263S,True,Queue,1,Waiting,8196
+2026-12-24T09:19:58.547961Z,Inbound,PT2M37.916359S,True,Extension,1,Answered,0114
+2026-12-24T09:19:58.319786Z,Inbound Queue,PT2.534133S,True,Queue,1,Waiting,8196
+2026-12-24T09:05:29.380789Z,Internal,PT3.413926S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T09:05:25.761829Z,Inbound,PT5M0.527773S,True,Extension,1,Answered,0113
+2026-12-24T09:05:25.532086Z,Inbound Queue,PT2.552698S,True,Queue,1,Waiting,8196
+2026-12-24T09:00:00.614107Z,Internal,PT0.434429S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T08:45:13.993384Z,Internal,PT3.412284S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T08:41:23.655584Z,Inbound,PT1M39.076401S,True,Extension,1,Answered,0112
+2026-12-24T08:41:23.524399Z,Inbound Queue,PT2.569489S,True,Queue,1,Waiting,8196
+2026-12-24T08:27:14.859296Z,Inbound,PT3M45.199201S,True,Extension,1,Answered,0113
+2026-12-24T08:27:14.613837Z,Inbound Queue,PT3.314475S,True,Queue,1,Waiting,8196
+2026-12-24T08:18:40.136293Z,Internal,PT3.418839S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T08:16:45.499212Z,Inbound,PT1M29.952431S,True,Extension,1,Answered,0112
+2026-12-24T08:16:45.31473Z,Inbound Queue,PT3.618602S,True,Queue,1,Waiting,8196
+2026-12-24T08:12:37.891576Z,Inbound,PT1M30.131434S,True,Extension,1,Answered,0114
+2026-12-24T08:12:37.725198Z,Inbound Queue,PT2.378992S,True,Queue,1,Waiting,8196
