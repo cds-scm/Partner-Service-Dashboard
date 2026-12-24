@@ -25961,3 +25961,5 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-24T08:16:45.31473Z,Inbound Queue,PT3.618602S,True,Queue,1,Waiting,8196
 2026-12-24T08:12:37.891576Z,Inbound,PT1M30.131434S,True,Extension,1,Answered,0114
 2026-12-24T08:12:37.725198Z,Inbound Queue,PT2.378992S,True,Queue,1,Waiting,8196
+2026-12-24T11:00:07.018472Z,Internal,PT3.513885S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-24T10:08:15.796716Z,Internal,PT3.530411S,True,Digital Receptionist,1,Answered,DialCode
