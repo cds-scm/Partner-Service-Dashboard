@@ -26017,3 +26017,23 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-25T03:15:53.487508Z,Inbound Queue,PT2.121272S,True,Queue,1,Waiting,8196
 2026-12-25T03:02:18.757656Z,Inbound,PT7M36.743777S,True,Extension,1,Answered,0112
 2026-12-25T03:02:18.652208Z,Inbound Queue,PT2.235147S,True,Queue,1,Waiting,8196
+2026-12-25T07:48:05.961753Z,Inbound Queue,PT4.521303S,True,Queue,1,Waiting,8048
+2026-12-25T07:47:35.564472Z,Inbound,PT28.523151S,True,Extension,1,Answered,0113
+2026-12-25T07:47:35.315118Z,Inbound Queue,PT2.132454S,True,Queue,1,Waiting,8196
+2026-12-25T07:42:38.329715Z,Internal,PT3.407742S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-25T07:42:46.792793Z,Inbound,PT1M40.719368S,True,Extension,1,Answered,0112
+2026-12-25T07:42:46.66246Z,Inbound Queue,PT1.972584S,True,Queue,1,Waiting,8196
+2026-12-25T07:39:19.775188Z,Inbound,PT2M28.465023S,True,Extension,1,Answered,0114
+2026-12-25T07:39:19.682083Z,Inbound Queue,PT1.844031S,True,Queue,1,Waiting,8196
+2026-12-25T07:36:26.461992Z,Inbound,PT4M6.045001S,True,Extension,1,Answered,0113
+2026-12-25T07:36:26.186945Z,Inbound Queue,PT1.803012S,True,Queue,1,Waiting,8196
+2026-12-25T07:15:57.131488Z,Inbound,PT1M28.530132S,True,Extension,1,Answered,0112
+2026-12-25T07:15:56.964106Z,Inbound Queue,PT2.920483S,True,Queue,1,Waiting,8196
+2026-12-25T06:59:30.463662Z,Inbound Queue,PT47.023169S,True,Queue,1,Waiting,8048
+2026-12-25T06:59:04.568987Z,Inbound,PT23.826175S,True,Extension,1,Answered,0114
+2026-12-25T06:59:04.447524Z,Inbound Queue,PT2.204836S,True,Queue,1,Waiting,8196
+2026-12-25T06:41:58.058332Z,Inbound,PT3M51.577195S,True,Extension,1,Answered,0113
+2026-12-25T06:41:57.834392Z,Inbound Queue,PT4.215059S,True,Queue,1,Waiting,8196
+2026-12-25T06:30:58.98261Z,Internal,PT3.413393S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-25T06:29:26.115913Z,Internal,PT3.412957S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-25T06:14:51.06469Z,Internal,PT3.402724S,True,Digital Receptionist,1,Answered,DialCode
