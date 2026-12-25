@@ -26065,3 +26065,6 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-25T08:08:44.263815Z,Inbound Queue,PT2.641229S,True,Queue,1,Waiting,8196
 2026-12-25T08:04:30.55732Z,Inbound,PT3M20.497077S,True,Extension,1,Answered,0112
 2026-12-25T08:04:30.492177Z,Inbound Queue,PT3.124188S,True,Queue,1,Waiting,8196
+2026-12-25T10:58:42.128219Z,Internal,PT3.513296S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-25T10:58:37.378524Z,Internal,PT3.411794S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-25T10:07:54.713664Z,Internal,PT3.504404S,True,Digital Receptionist,1,Answered,DialCode
