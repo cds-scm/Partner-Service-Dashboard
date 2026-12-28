@@ -26150,3 +26150,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-28T08:29:46.991663Z,Inbound Queue,PT2.547014S,True,Queue,1,Waiting,8196
 2026-12-28T08:25:13.440837Z,Inbound,PT2M5.920635S,True,Extension,1,Answered,0112
 2026-12-28T08:25:13.322219Z,Inbound Queue,PT1.882786S,True,Queue,1,Waiting,8196
+2026-12-28T11:00:04.768648Z,Internal,PT3.413845S,True,Digital Receptionist,1,Answered,DialCode
