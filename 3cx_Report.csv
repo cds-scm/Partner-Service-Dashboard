@@ -26068,3 +26068,21 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-25T10:58:42.128219Z,Internal,PT3.513296S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-25T10:58:37.378524Z,Internal,PT3.411794S,True,Digital Receptionist,1,Answered,DialCode
 2026-12-25T10:07:54.713664Z,Internal,PT3.504404S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-28T02:46:15.464252Z,Inbound Queue,PT16.418631S,True,Queue,1,Waiting,8048
+2026-12-28T02:45:53.905659Z,Inbound,PT20.07914S,True,Extension,1,Answered,0112
+2026-12-28T02:45:53.768482Z,Inbound Queue,PT1.652123S,True,Queue,1,Waiting,8196
+2026-12-28T02:42:19.926612Z,Inbound,PT5M20.954155S,True,Extension,1,Answered,0114
+2026-12-28T02:42:19.867658Z,Inbound Queue,PT1.860518S,True,Queue,1,Waiting,8196
+2026-12-28T02:34:32.985621Z,Inbound,PT6M17.143505S,True,Extension,1,Answered,0113
+2026-12-28T02:34:32.800296Z,Inbound Queue,PT2.030157S,True,Queue,1,Waiting,8196
+2026-12-28T02:34:21.154424Z,Outbound,PT0S,False,External,1,Unanswered,10007
+2026-12-28T02:32:08.675874Z,Internal,PT0S,False,System,1,Unanswered,02451755
+2026-12-28T02:25:21.150059Z,Internal,PT3.413225S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-28T02:23:13.61046Z,Outbound,PT3M39.266829S,True,External,1,Answered,10009
+2026-12-28T02:14:11.858061Z,Outbound,PT1M10.1347S,True,External,1,Answered,10009
+2026-12-28T02:13:21.632508Z,Internal,PT3.51628S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-28T02:02:20.790862Z,Inbound,PT5M33.802861S,True,Extension,1,Answered,0112
+2026-12-28T02:02:20.666245Z,Inbound Queue,PT2.758699S,True,Queue,1,Waiting,8196
+2026-12-28T01:57:48.199119Z,Internal,PT0.275844S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-28T01:56:21.62043Z,Internal,PT3.412777S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-28T01:48:23.491052Z,Internal,PT3.405843S,True,Digital Receptionist,1,Answered,DialCode
