@@ -26238,3 +26238,5 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-29T08:11:33.776296Z,Inbound Queue,PT2.276323S,True,Queue,1,Waiting,8196
 2026-12-29T08:09:31.218864Z,Inbound,PT48.378572S,True,Extension,1,Answered,0114
 2026-12-29T08:09:30.949627Z,Inbound Queue,PT2.434935S,True,Queue,1,Waiting,8196
+2026-12-29T10:58:59.027417Z,Internal,PT3.502855S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-29T10:05:29.6033Z,Internal,PT3.406769S,True,Digital Receptionist,1,Answered,DialCode
