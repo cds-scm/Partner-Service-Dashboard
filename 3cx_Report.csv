@@ -26226,3 +26226,15 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-29T06:09:16.331223Z,Inbound,PT4M11.779789S,True,Extension,1,Answered,0113
 2026-12-29T06:09:16.11943Z,Inbound Queue,PT2.723391S,True,Queue,1,Waiting,8196
 2026-12-29T06:03:26.234405Z,Internal,PT3.402928S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-29T09:17:02.382419Z,Inbound,PT8M48.39776S,True,Extension,1,Answered,0113
+2026-12-29T09:17:02.259954Z,Inbound Queue,PT2.211995S,True,Queue,1,Waiting,8196
+2026-12-29T09:01:42.930742Z,Inbound,PT3M44.129146S,True,Extension,1,Answered,0112
+2026-12-29T09:01:42.732867Z,Inbound Queue,PT5.66218S,True,Queue,1,Waiting,8196
+2026-12-29T08:53:38.183982Z,Inbound,PT10M19.868485S,True,Extension,1,Answered,0114
+2026-12-29T08:53:37.953677Z,Inbound Queue,PT2.333097S,True,Queue,1,Waiting,8196
+2026-12-29T08:41:04.169267Z,Inbound,PT55.118374S,True,Extension,1,Answered,0113
+2026-12-29T08:41:03.947899Z,Inbound Queue,PT2.484163S,True,Queue,1,Waiting,8196
+2026-12-29T08:11:33.91957Z,Inbound,PT2M8.759043S,True,Extension,1,Answered,0112
+2026-12-29T08:11:33.776296Z,Inbound Queue,PT2.276323S,True,Queue,1,Waiting,8196
+2026-12-29T08:09:31.218864Z,Inbound,PT48.378572S,True,Extension,1,Answered,0114
+2026-12-29T08:09:30.949627Z,Inbound Queue,PT2.434935S,True,Queue,1,Waiting,8196
