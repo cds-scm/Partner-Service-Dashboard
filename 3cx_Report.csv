@@ -26291,3 +26291,4 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-30T08:17:54.021772Z,Inbound Queue,PT4.333609S,True,Queue,1,Waiting,8048
 2026-12-30T08:17:29.417352Z,Inbound,PT22.378201S,True,Extension,1,Answered,0113
 2026-12-30T08:17:29.288095Z,Inbound Queue,PT2.458922S,True,Queue,1,Waiting,8196
+2026-12-30T10:33:25.373073Z,Internal,PT3.42992S,True,Digital Receptionist,1,Answered,DialCode
