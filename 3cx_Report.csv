@@ -26285,3 +26285,9 @@ StartTime,Direction,TalkingDuration,Answered,CallType,CallID,Status,To
 2026-12-30T06:30:57.618107Z,Inbound,PT17M5.63467S,True,Extension,1,Answered,0113
 2026-12-30T06:30:57.402979Z,Inbound Queue,PT1.837104S,True,Queue,1,Waiting,8196
 2026-12-30T06:10:49.235132Z,Internal,PT3.311557S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-30T10:01:43.076499Z,Internal,PT3.513306S,True,Digital Receptionist,1,Answered,DialCode
+2026-12-30T09:53:26.993222Z,Inbound,PT1M32.310856S,True,Extension,1,Answered,0113
+2026-12-30T09:53:26.848668Z,Inbound Queue,PT3.143885S,True,Queue,1,Waiting,8196
+2026-12-30T08:17:54.021772Z,Inbound Queue,PT4.333609S,True,Queue,1,Waiting,8048
+2026-12-30T08:17:29.417352Z,Inbound,PT22.378201S,True,Extension,1,Answered,0113
+2026-12-30T08:17:29.288095Z,Inbound Queue,PT2.458922S,True,Queue,1,Waiting,8196
